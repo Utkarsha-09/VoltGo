@@ -1,56 +1,96 @@
-# Welcome to your Expo app 👋
+# VoltGo – EV Charging Station Discovery App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**Discover. Locate. Charge.**
 
-## Get started
+VoltGo is a cross-platform mobile application prototype designed to simplify the discovery of electric vehicle charging stations. It provides an intuitive interface for exploring charging stations, accessing QR scanning, and managing user profiles.
 
-1. Install dependencies
+The project is being developed using React Native and Expo, with a Node.js backend and MongoDB database.
 
-   ```bash
-   npm install
-   ```
+## Features
 
-2. Start the app
+- **Home Dashboard:** Central dashboard with an overview of the VoltGo experience.
+- **Explore Stations:** Browse demonstration EV charging station listings with search and filtering interfaces.
+- **QR Scanner:** QR scanning interface for the charging workflow.
+- **User Profile:** Profile screen with user information and demonstration statistics.
+- **Cross-Platform UI:** Built with Expo and React Native for Android and web compatibility.
 
-   ```bash
-   npx expo start
-   ```
+## Technology Stack
 
-In the output, you'll find options to open the app in a
+| Category | Technologies |
+|---|---|
+| Mobile App | React Native, Expo |
+| Programming Language | TypeScript, JavaScript |
+| Navigation | Expo Router |
+| Backend | Node.js, Express.js |
+| Database | MongoDB, Mongoose |
+| Security | Helmet, CORS |
+| Authentication | JWT (planned) |
+| Build Tools | EAS Build |
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Project Structure
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```text
+VoltGo/
+├── backend/
+│   ├── config/
+│   │   └── db.js
+│   ├── server.js
+│   ├── package.json
+│   └── .gitignore
+├── src/
+│   ├── app/
+│   │   ├── index.tsx
+│   │   ├── explore.tsx
+│   │   ├── scan.tsx
+│   │   └── profile.tsx
+│   └── components/
+├── assets/
+├── app.json
+├── eas.json
+├── package.json
+└── README.md
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+## Getting Started
 
-### Other setup steps
+### Prerequisites
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+- Node.js
+- npm
+- Git
+- Android emulator or compatible device
 
-## Learn more
+### 1. Clone the Repository
 
-To learn more about developing your project with Expo, look at the following resources:
+```bash
+git clone https://github.com/Utkarsha-09/VoltGo.git
+cd VoltGo
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### 2. Install Mobile Dependencies
 
-## Join the community
+```bash
+npm install
+```
 
-Join our community of developers creating universal apps.
+### 3. Start the Mobile Application
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+npx expo start
+```
+
+### 4. Backend Setup
+
+Navigate to the backend directory:
+
+```bash
+cd backend
+npm install
+```
+
+Create a `.env` file inside the backend directory:
+
+```env
+PORT=5000
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your
